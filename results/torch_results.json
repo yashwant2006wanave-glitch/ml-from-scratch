@@ -1,0 +1,158 @@
+{
+  "rows": [
+    {
+      "dataset": "digits",
+      "model": "Feedforward net",
+      "metric": "test accuracy",
+      "custom": 0.9755555391311646,
+      "torch_ref": 0.9755555391311646,
+      "abs_diff": 0.0,
+      "final_train_loss_custom": 0.05509188185904366,
+      "final_train_loss_torch": 0.05505422512020946,
+      "max_param_diff": 0.028947100043296814,
+      "seconds": 1.7
+    },
+    {
+      "dataset": "digits",
+      "model": "CNN (custom im2col conv)",
+      "metric": "test accuracy",
+      "custom": 0.9644444584846497,
+      "torch_ref": 0.9644444584846497,
+      "abs_diff": 0.0,
+      "final_train_loss_custom": 0.13805353701247405,
+      "final_train_loss_torch": 0.1380536206033421,
+      "max_param_diff": 2.0503997802734375e-05,
+      "seconds": 1.2
+    },
+    {
+      "dataset": "digits",
+      "model": "LSTM (rows as steps)",
+      "metric": "test accuracy",
+      "custom": 0.9666666388511658,
+      "torch_ref": 0.9666666388511658,
+      "abs_diff": 0.0,
+      "final_train_loss_custom": 0.08452673484284345,
+      "final_train_loss_torch": 0.08452690198586088,
+      "max_param_diff": 1.659989356994629e-05,
+      "seconds": 1.8
+    },
+    {
+      "dataset": "digits",
+      "model": "RNN (rows as steps)",
+      "metric": "test accuracy",
+      "custom": 0.9444444179534912,
+      "torch_ref": 0.9444444179534912,
+      "abs_diff": 0.0,
+      "final_train_loss_custom": 0.07424196033408753,
+      "final_train_loss_torch": 0.07424189568495167,
+      "max_param_diff": 8.344650268554688e-07,
+      "seconds": 1.2
+    },
+    {
+      "dataset": "iris",
+      "model": "Feedforward net",
+      "metric": "test accuracy",
+      "custom": 0.9777777791023254,
+      "torch_ref": 0.9777777791023254,
+      "abs_diff": 0.0,
+      "final_train_loss_custom": 0.0818785163973059,
+      "final_train_loss_torch": 0.0818785027733871,
+      "max_param_diff": 3.986060619354248e-07,
+      "seconds": 0.1
+    },
+    {
+      "dataset": "wine",
+      "model": "Feedforward net",
+      "metric": "test accuracy",
+      "custom": 1.0,
+      "torch_ref": 1.0,
+      "abs_diff": 0.0,
+      "final_train_loss_custom": 0.005649999024406556,
+      "final_train_loss_torch": 0.005649993601705759,
+      "max_param_diff": 4.3213367462158203e-07,
+      "seconds": 0.1
+    },
+    {
+      "dataset": "breast_cancer",
+      "model": "Feedforward net",
+      "metric": "test accuracy",
+      "custom": 0.9532163739204407,
+      "torch_ref": 0.9532163739204407,
+      "abs_diff": 0.0,
+      "final_train_loss_custom": 0.0013078186518794782,
+      "final_train_loss_torch": 0.0013078193070812896,
+      "max_param_diff": 8.344650268554688e-07,
+      "seconds": 0.4
+    },
+    {
+      "dataset": "synthetic reverse (len 6, 8 symbols)",
+      "model": "Encoder-Decoder Transformer",
+      "metric": "sequence exact-match",
+      "custom": 0.970703125,
+      "torch_ref": 0.951171875,
+      "abs_diff": 0.01953125,
+      "final_train_loss_custom": 0.032552946358919144,
+      "final_train_loss_torch": 0.003987516276538372,
+      "max_param_diff": 0.15430450439453125,
+      "seconds": 14.1
+    },
+    {
+      "dataset": "synthetic reverse (len 6, 8 symbols)",
+      "model": "Encoder-Decoder Transformer",
+      "metric": "token accuracy",
+      "custom": 0.994140625,
+      "torch_ref": 0.9908854365348816,
+      "abs_diff": 0.003255188465118408,
+      "final_train_loss_custom": 0.032552946358919144,
+      "final_train_loss_torch": 0.003987516276538372,
+      "max_param_diff": 0.15430450439453125,
+      "seconds": 14.1
+    },
+    {
+      "dataset": "synthetic copy (len 6, 8 symbols)",
+      "model": "Encoder-Decoder Transformer",
+      "metric": "sequence exact-match",
+      "custom": 0.982421875,
+      "torch_ref": 0.98046875,
+      "abs_diff": 0.001953125,
+      "final_train_loss_custom": 0.0006352294585667551,
+      "final_train_loss_torch": 0.018859807401895523,
+      "max_param_diff": 0.11270022392272949,
+      "seconds": 14.6
+    },
+    {
+      "dataset": "synthetic copy (len 6, 8 symbols)",
+      "model": "Encoder-Decoder Transformer",
+      "metric": "token accuracy",
+      "custom": 0.9970703125,
+      "torch_ref": 0.9967448115348816,
+      "abs_diff": 0.0003255009651184082,
+      "final_train_loss_custom": 0.0006352294585667551,
+      "final_train_loss_torch": 0.018859807401895523,
+      "max_param_diff": 0.11270022392272949,
+      "seconds": 14.6
+    }
+  ],
+  "transformer_divergence": {
+    "float32": {
+      "1": 1.1771917343139648e-05,
+      "5": 4.407018423080444e-05,
+      "20": 0.00016954541206359863,
+      "50": 0.0041442736983299255,
+      "100": 0.014159254729747772,
+      "200": 0.06812620908021927,
+      "400": 0.09323478490114212,
+      "600": 0.15430450439453125
+    },
+    "float64": {
+      "1": 2.6256774532384952e-14,
+      "5": 5.019595850086489e-14,
+      "20": 1.7227885784620867e-13,
+      "50": 5.48922018950293e-13,
+      "100": 8.950201690893778e-13,
+      "200": 2.7937249735821013e-11,
+      "400": 0.06274071261608702,
+      "600": 0.12269240579603219
+    }
+  }
+}
