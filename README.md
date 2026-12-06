@@ -61,8 +61,8 @@ Everything runs offline on CPU. Datasets are bundled with scikit-learn, while de
 - CNN: 96.4%
 - LSTM: 96.7%
 - RNN: 94.4%
-- Transformer sequence reversal: 99.8% exact match
-- Transformer copying: 95.9%
+- Transformer sequence reversal: 97.07% 
+- Transformer sequence copying: 98.24%
 
 ## Known Limitations
 

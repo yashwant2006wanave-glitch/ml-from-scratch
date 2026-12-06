@@ -4,3 +4,5 @@ scikit-learn>=1.4
 torch>=2.2
 pytest>=8.0
 matplotlib>=3.8
+pandas
+seaborn
